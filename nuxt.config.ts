@@ -87,8 +87,9 @@ export default defineNuxtConfig({
     // (client-side: the site is static); after that the choice lives in a cookie
     // set by the switch, and nothing redirects again.
     //
-    // Pinned to 10.2.1: 10.2.4+ depends on vue-router 5 and would install a
-    // second router next to Nuxt 4.2's vue-router 4.
+    // Pinned to 10.7.0, the release built against Nuxt 4.7: both use
+    // vue-router 5, so there is one router in the tree. Move it together with
+    // Nuxt, not on its own.
     //
     // Messages are split per area (i18n/locales/<code>/*.json), each file with
     // one top-level namespace of the same name, so the files never collide when
